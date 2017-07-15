@@ -1,6 +1,1 @@
-# Sequence Diagram
-
-{{{{{ blue-modern
-   alice->bob: Test
-   bob->alice: Test response
-}}}}}
+My first page
